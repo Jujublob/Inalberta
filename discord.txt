@@ -1,808 +1,257 @@
-ok, je réexplique.
+════════════════════════════════════════════════════════════════
+ INALBERTA — Notes et échanges Discord (triés et structurés)
+════════════════════════════════════════════════════════════════
 
-a=02257136
+Source : serveur Discord « Inalberta », salon #général et fil Inalberta.
+Dates d'origine : 16/12/2026 (soir) et 17/12/2026 (« Hier à … » dans
+les messages d'origine). Serveur créé par Jujublob [AS], avec
+Spacetrale [REM] et RS.13$ܓ$ܓܛܓ [DevH].
 
-R=43316479
-
-et actuelement:
-
-4=11662568
-
-mais nouvelement, 
-
-4= y5x ou x3y
-
-en gros, quand ca commence par y, ca prend le chifre en dessous, et par x, celui du dessus, comme ca le dev, il est bien embeté, il se trompe, il se retourve avec truc, et bref
-
-
-
-balise de début de création d'images: !i&#12392;&#12390;&#12418;&#32186;&#40599;&#12394;&#30011;&#20687;&#12398;&#34920;&#31034;tµ
-
-de fin de créationd'images: '"&#923;&#965;&#960;&#951;&#961;&#8056;&#957;&#964;&#941;&#955;&#959;&#962;&#964;&#8134;&#962;&#964;&#959;&#8166;&#954;&#945;&#955;&#959;&#8166;&#949;&#7984;&#948;&#974;&#955;&#959;&#965;&#7952;&#960;&#953;&#948;&#949;&#943;&#958;&#949;&#969;&#962;'°
+Ce fichier est une transcription réorganisée :
+- Les échanges inutiles (salutations, blagues, hors-sujet, drama) ont
+  été supprimés.
+- Les passages qui ne sont plus d'actualité sont conservés mais
+  marqués [OBSOLÈTE].
+- Les passages que JUJUBLOB a mis à jour pour rester d'actualité sont
+  marqués [MISE À JOUR] : attention, ce ne sont plus les messages
+  d'origine, ils ont été modifiés.
 
 
+────────────────────────────────────────────────────────────────
+ 1. ORIGINE ET BUT DU PROJET
+────────────────────────────────────────────────────────────────
+
+Jujublob [AS], 16/12/2026 23:50 :
+    « le but ce serras d'avoir le pire language de progra du monde !
+      genre incodable à la main, seule une ia peux le faire, et
+      telleeeeement copliqué. »
+
+Exemple de la comparaison : en HTML il faut faire
+    <p>chalut</p>
+pour afficher du texte. En Inalberta, la même chose donne :
+    }&#26174;&#31034;&#25991;&#26412;{'(!>chorizo---!.:;tr***%%%%¨¨ s---!.:;bon---!.:;!<!)'!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;!!!
+
+(Inalberta = l'inverse d'Albert : pas un langage léger et facile à
+comprendre, il doit être méga lourd, difficile à comprendre et super
+dur à coder. Le plus dur, ce n'est pas de l'écrire, c'est de le lire.)
+
+Décisions :
+- Le langage ne sera pas mis en ligne : c'est juste pour s'amuser à
+  le créer. (« Sur GitHub à la limite » — ce dépôt sert de notes.)
+- Jujublob fait un site qui traduit l'Inalberta en HTML pour tester
+  le code : c'est le fichier `index.html` de ce dépôt.
+- Comparaison de la communauté avec le brainfuck ; Jujublob concède
+  que des gens ont fait mieux, mais le brainfuck est « quand même
+  moins impressionnant que l'Inalberta » :
+
+    ++++++++++[>+++++++++++>+++<<-]>+++++.------------------.+++++++++++.+++++++++.-.>++.<-.------------------.+++++++++++.+++++++++.-.
+    → affiche « salut salut »
+
+    }&#26174;&#31034;&#25991;&#26412;{'(!>6032407202257136961930072415541402015045.:;!<!)'!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???}&#26174;&#31034;&#25991;&#26412;{'(!>6032407202257136961930072415541402015045.:;!<!)'!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???
+    → affiche « salut salut » aussi
+
+[ANECTODE] Gemini, sollicité pour rendre le langage encore plus dur,
+a proposé d'ajouter §∅§ dans la balise d'ouverture et //~[INV:3|XOR:0x7A]~//
+dans le contenu. Refusé : c'était bâclé, Gemini n'avait pas compris
+ce que le code devait afficher. C'était une blague, ça ne sera pas
+fait.
 
 
+────────────────────────────────────────────────────────────────
+ 2. SYNTAXE DU LANGAGE
+────────────────────────────────────────────────────────────────
 
-Jujublob [AS],  — Hier à 23:09
-lol
-'"&#923;&#965;&#960;&#951;&#961;&#8056;&#957; &#964;&#941;&#955;&#959;&#962; &#964;&#8134;&#962; &#964;&#959;&#8166; &#954;&#945;&#955;&#959;&#8166; &#949;&#7984;&#948;&#974;&#955;&#959;&#965; &#7952;&#960;&#953;&#948;&#949;&#943;&#958;&#949;&#969;&#962;'°
-ca se traduit par: Λυπηρὸν τέλος τῆς τοῦ καλοῦ εἰδώλου ἐπιδείξεως
-c du grec ancien
-qui veut dire:
-Spacetrale [REM],  — 23:11
-😭
-Jujublob [AS],  — 23:11
-Triste fin de l'affichage de la jolie image
+Structure d'un bloc de texte (explication de Jujublob) :
 
+  }&#26174;&#31034;&#25991;&#26412;{
+      Balise de début, l'équivalent de <p> en HTML.
+      - Encadrée par des accolades inversées (}{) pour « bien
+        retourner le cerveau des devs habitués à des trucs logiques ».
+      - Contenu : « 显示文本 » (afficher le texte), du chinois, passé
+        en entités HTML d'avant l'UTF-8 (quand les « é » étaient
+        immondes).
 
+  '(!>  ...  .:;!<!)'
+      Ouverture : '(!>  — Fermeture : .:;!<!)'
+      (« si on traduit en html, ça veut dire… à ou à la limite >a</ »)
 
-je discute avec claude opus, ca a l'air faisable
-Spacetrale [REM],  — Hier à 23:06
-d'accord
-Jujublob [AS],  — Hier à 23:09
-!i&#12392;&#12390;&#12418;&#32186;&#40599;&#12394;&#30011;&#20687;&#12398;&#34920;&#31034;tµ
-ca c'est pour ouvrir la comande
-Spacetrale [REM],  — Hier à 23:09
-oki
-Jujublob [AS],  — Hier à 23:09
-ca veut dire とても綺麗な画像の表示
-qu veux dire:
-Affichage de l'image très jolie
-Spacetrale [REM],  — Hier à 23:09
-mdr
-incroyable
+  Le contenu entre les deux : la suite des codes à 8 chiffres de
+  chaque caractère (voir table au point 3).
 
+  !!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???
+      Balise de fin, pareil que la première : du code d'avant l'UTF-8,
+      mais en hindi cette fois. Traduction : टेक्स्ट प्रदर्शन की समाप्ति
+      = « fin de l'affichage du texte ».
 
+Exemple complet — affiche « salut salut » :
+    }&#26174;&#31034;&#25991;&#26412;{'(!>6032407202257136961930072415541402015045.:;!<!)'!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???}&#26174;&#31034;&#25991;&#26412;{'(!>6032407202257136961930072415541402015045.:;!<!)'!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???
 
+  (détail : s=60324072, a=02257136, l=96193007, u=24155414,
+   t=02015045 → 6032407202257136961930072415541402015045)
 
+Affiche juste « a » :
+    }&#26174;&#31034;&#25991;&#26412;{'(!>02257136.:;!<!)'!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???
 
-Spacetrale [REM],  — Hier à 22:43
-Image
- [REM], 
-Jujublob [AS],  — Hier à 22:58
-j'ai une idée: coder une image en Inalberta
-Spacetrale [REM],  — Hier à 22:58
-OHHHH
-Jujublob [AS],  — Hier à 22:58
-bon, apres faut donner ce skill a inalberta
-Spacetrale [REM],  — Hier à 22:58
-intéressant
-ui
-Jujublob [AS],  — Hier à 22:59
-genre bien hard quoi
-attend, je me docu sur le codage d'image en language normal
-Jujublob [AS],  — Hier à 23:06
-je discute avec claude opus, ca a l'air faisable
-Spacetrale [REM],  — Hier à 23:06
-d'accord
+Règles logiques derrière :
+  1. S'il y a dans le code le moindre espace ou retour à la ligne,
+     le code échoue. Impossible de structurer le code.
+  2. L'espace n'existe PAS.
 
+  [OBSOLÈTE] Première idée pour l'espace (17/12/2026, 00:40) :
+  « quand on veut écrire un espace, on doit faire ça, comme ça c'est
+  bien dire, lol » — l'encodage de l'espace comme caractère à part.
 
+  [MISE À JOUR — plus les messages d'actualité] Règle actuelle de
+  l'espace : un bloc complet par mot, deux blocs collés = un espace.
+  En HTML, l'équivalent obligatoire pour écrire une phrase serait :
+      <p>salut,</p><p>je</p><p>suis</p><p>JUJUBLOB</p>
+  « une horreur lol… » — c'est cette règle qu'implémente index.html.
 
-au fait, voici le code pour écrire "salut salut" }&#26174;&#31034;&#25991;&#26412;{'(!>6032407202257136961930072415541402015045.:;!<!)'!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???}&#26174;&#31034;&#25991;&#26412;{'(!>6032407202257136961930072415541402015045.:;!<!)'!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???
-
-en fait, quand ont veux écrire un espace, otn doti faire ca, comme ca c bien dire, lol
+[OBSOLÈTE] Ancienne version du code « salut salut » (17/12/2026,
+00:35), avec les numéros remplacés par du texte :
+    }&#26174;&#31034;&#25991;&#26412;{'(!>ICILESNUMéROSPASSéPARé.:;!<!)'!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???
+(sert juste d'exemple de ce qu'il ne fallait pas garder)
 
 
+────────────────────────────────────────────────────────────────
+ 3. TABLE DE CORRESPONDANCE (codes à 8 chiffres)
+────────────────────────────────────────────────────────────────
 
-Jujublob [AS],  — Hier à 00:39
-sinon, l'ia fais des changement qu'ont vas pas comprendre, et ont vas finir a la ramasse avec un language qu'ont comprend pas
-voici un code qui affiche salut
-}&#26174;&#31034;&#25991;&#26412;{'(!>60324072é02257136é96193007é24155414é02015045.:;!<!)'!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???
-
-
-Jujublob [AS],  — Hier à 00:40
-ah, petit probleme
-RS.13$ܓ$ܓܛܓ [DevH],  — Hier à 00:40
-quoi
-Jujublob [AS],  — Hier à 00:41
-}&#26174;&#31034;&#25991;&#26412;{'(!>6032407202257136961930072415541402015045.:;!<!)'!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???
-voila
-RS.13$ܓ$ܓܛܓ [DevH],  — Hier à 00:41
-ok
-salut a toi aussi
-
-
-
-Jujublob [AS],  — Hier à 00:35
-le code pour l'instant c 
-
-}&#26174;&#31034;&#25991;&#26412;{'(!>ICILESNUMéROSPASSéPARé.:;!<!)'!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???
-
-
- [AS], 
-Spacetrale [REM],  — Hier à 00:24
-Yay
-RS.13$ܓ$ܓܛܓ [DevH],  — Hier à 00:25
-just une question comment vous aller le mettre en ligne
-Jujublob [AS],  — Hier à 00:25
-perso, je compte pas le mettre ne ligne
-juste s'ammuser a le créé
- [DevH], 
-Spacetrale [REM],  — Hier à 00:25
-Python, c++, sql c pas utile pour ça jpense ;-;
- [AS], 
-Spacetrale [REM],  — Hier à 00:25
-Sur github à la limite
-RS.13$ܓ$ܓܛܓ [DevH],  — Hier à 00:26
-sa c just une moitier je t'assur
-
-
-et tout associé par claude:
+Chaque caractère a son propre code à 8 chiffres, généré sur
+https://www.random.org/ (vrais nombres aléatoires, basés sur le bruit
+atmosphérique). Le code est STATIQUE, contrairement au malbolge.
 
 MINUSCULES
-a 02257136   b 65878203   c 44626463   d 20540537
-e 92939944   f 39196659   g 38268949   h 99837122
-i 02806076   j 64300276   k 88509070   l 96193007
-m 46469844   n 27707301   o 18348360   p 28589899
-q 46106472   r 61302560   s 60324072   t 02015045
-u 24155414   v 34644197   w 93070237   x 95406021
-y 27216670   z 74397366
+  a 02257136   b 65878203   c 44626463   d 20540537
+  e 92939944   f 39196659   g 38268949   h 99837122
+  i 02806076   j 64300276   k 88509070   l 96193007
+  m 46469844   n 27707301   o 18348360   p 28589899
+  q 46106472   r 61302560   s 60324072   t 02015045
+  u 24155414   v 34644197   w 93070237   x 95406021
+  y 27216670   z 74397366
 
 MAJUSCULES
-A 29528864   B 85818158   C 55509381   D 91650845
-E 10828674   F 70534347   G 29582208   H 29515349
-I 85988077   J 52022480   K 45135694   L 45478285
-M 68790274   N 78124948   O 33183935   P 68561032
-Q 16615457   R 43316479   S 88970166   T 61341815
-U 38437167   V 98629994   W 99177101   X 74604983
-Y 05469939   Z 74493068
+  A 29528864   B 85818158   C 55509381   D 91650845
+  E 10828674   F 70534347   G 29582208   H 29515349
+  I 85988077   J 52022480   K 45135694   L 45478285
+  M 68790274   N 78124948   O 33183935   P 68561032
+  Q 16615457   R 43316479   S 88970166   T 61341815
+  U 38437167   V 98629994   W 99177101   X 74604983
+  Y 05469939   Z 74493068
 
 MINUSCULES ACCENTUÉES
-à 59264789   â 65574001   æ 71752853   ç 30213734
-é 89764859   è 38221120   ê 23131054   ë 97993648
-î 36892884   ï 33817758   ô 46494678   œ 97869573
-ù 10498933   û 96252426   ü 18658177   ÿ 29799536
+  à 59264789   â 65574001   æ 71752853   ç 30213734
+  é 89764859   è 38221120   ê 23131054   ë 97993648
+  î 36892884   ï 33817758   ô 46494678   œ 97869573
+  ù 10498933   û 96252426   ü 18658177   ÿ 29799536
 
 MAJUSCULES ACCENTUÉES
-À 73277555   Â 38633395   Æ 01600142   Ç 30209500
-É 14391036   È 28952328   Ê 05897566   Ë 87510041
-Î 83012522   Ï 96267072   Ô 84625604   Œ 55516147
-Ù 93961271   Û 26117543   Ü 47722498   Ÿ 39031198
-
-CHIFFRES
-(message discord modifié: ici, ls chifres, ils ont changé, ont utilise plus un code a 8 chofre générésur random.org, mais le truc avec x1y tu vois ? bref)
+  À 73277555   Â 38633395   Æ 01600142   Ç 30209500
+  É 14391036   È 28952328   Ê 05897566   Ë 87510041
+  Î 83012522   Ï 96267072   Ô 84625604   Œ 55516147
+  Ù 93961271   Û 26117543   Ü 47722498   Ÿ 39031198
 
 PONCTUATION
-. 01449835   , 13683408   ; 86475758   : 98479299
-! 84161290   ? 34184282   … 22242929
+  . 01449835   , 13683408   ; 86475758   : 98479299
+  ! 84161290   ? 34184282   … 22242929
 
 GUILLEMETS
-' 79116960   ’ 30085614   " 39359425   « 67901294
-» 99137486   “ 48369754   ” 60765759
+  ' 79116960   ’ 30085614   " 39359425   « 67901294
+  » 99137486   “ 48369754   ” 60765759
 
 TIRETS
-- 62747938   – 59975580   — 86515631   _ 61300960
+  - 62747938   – 59975580   — 86515631   _ 61300960
 
 PARENTHÈSES
-( 38927545   ) 98927089   [ 43118945   ] 75094346
-{ 49796083   } 37960777
+  ( 38927545   ) 98927089   [ 43118945   ] 75094346
+  { 49796083   } 37960777
 
 BARRES
-/ 59112684   \ 02231276   | 01998578
+  / 59112684   \ 02231276   | 01998578
 
 SYMBOLES
-@ 14707636   # 68933843   & 68540660   § 71572686
-* 02860516
+  @ 14707636   # 68933843   & 68540660   § 71572686
+  * 02860516
 
 CALCUL
-+ 14946585   = 31677092   × 16301868   ÷ 42745018
-< 26518181   > 09639787   % 81073320   ° 09294622
+  + 14946585   = 31677092   × 16301868   ÷ 42745018
+  < 26518181   > 09639787   % 81073320   ° 09294622
+
 MONNAIES
-€ 88440097   $ 69310574   £ 98557235
-
-
-
-
-
-
-
-
-
-wi let gooog
-Spacetrale [REM],  — Hier à 00:19
-Après jtavoue même moi j'ai pas compris la typo
-Jujublob [AS],  — Hier à 00:19
-je lui demande d'utiliser https://www.random.org/
-RANDOM.ORG - True Random Number Service
-RANDOM.ORG offers true random numbers to anyone on the Internet. The randomness comes from atmospheric noise, which for many purposes is better than the pseudo-random number algorithms typically used in computer programs.
- [REM], 
-Jujublob [AS],  — Hier à 00:20
-c quoi que t'à pas compris
- [AS], 
-Spacetrale [REM],  — Hier à 00:20
-W
-RS.13$ܓ$ܓܛܓ [DevH],  — Hier à 00:20
-bon en fait sa chaque l'etre a la valeur numerique et la chifre l'inverse
- [AS], 
-Spacetrale [REM],  — Hier à 00:20
-À peut près tout ;-;
-Genre faudrait réussir à séparer les instructions pour traduire
- [AS], 
-RS.13$ܓ$ܓܛܓ [DevH],  — Hier à 00:20
-c quoi
-Spacetrale [REM],  — Hier à 00:20
-Mais si on à pas de fermeture d'instruction bon...
-RS.13$ܓ$ܓܛܓ [DevH],  — Hier à 00:21
-qui peut me donner le code
- [DevH], 
-Jujublob [AS],  — Hier à 00:21
-code de quoi ?
-RS.13$ܓ$ܓܛܓ [DevH],  — Hier à 00:22
-vous cree un language sont code ?
-Spacetrale [REM],  — Hier à 00:22
-Bah la actuellement on réfléchit encore à la typo nn?
-Jujublob [AS],  — Hier à 00:22
-tout les codes qui seront utilisé mais créé par des calculs complexes en fonciton de la pression athmosphérique
-02257136
-65878203
-44626463
-20540537
-92939944
-39196659
-38268949
-99837122
-02806076
-64300276
-88509070
-96193007
-46469844
-27707301
-18348360
-28589899
-46106472
-61302560
-60324072
-02015045
-24155414
-34644197
-93070237
-95406021
-27216670
-74397366
-29528864
-85818158
-55509381
-91650845
-10828674
-70534347
-29582208
-29515349
-85988077
-52022480
-45135694
-45478285
-68790274
-78124948
-33183935
-68561032
-16615457
-43316479
-88970166
-61341815
-38437167
-98629994
-99177101
-74604983
-05469939
-74493068
-59264789
-65574001
-71752853
-30213734
-89764859
-38221120
-23131054
-97993648
-36892884
-33817758
-46494678
-97869573
-10498933
-96252426
-18658177
-29799536
-73277555
-38633395
-01600142
-30209500
-14391036
-28952328
-05897566
-87510041
-83012522
-96267072
-84625604
-55516147
-93961271
-26117543
-47722498
-39031198
-62804800
-30603810
-75008634
-99780645
-11662568
-67338480
-79988071
-66919793
-85674908
-86637106
-01449835
-13683408
-86475758
-98479299
-84161290
-34184282
-22242929
-79116960
-30085614
-39359425
-67901294
-99137486
-48369754
-60765759
-62747938
-59975580
-86515631
-61300960
-38927545
-98927089
-43118945
-75094346
-49796083
-37960777
-59112684
-02231276
-01998578
-14707636
-68933843
-68540660
-71572686
-02860516
-14946585
-31677092
-16301868
-42745018
-26518181
-09639787
-81073320
-09294622
-88440097
-69310574
-98557235
-63416557
-29217467
- [AS], 
-Spacetrale [REM],  — Hier à 00:23
-Nan incroyable le 95406021
-RS.13$ܓ$ܓܛܓ [DevH],  — Hier à 00:23
-bon colle sa sur ton claud
-
-
-
-
-
-Spacetrale [REM],  — Hier à 00:04
-C'est très beau
-RS.13$ܓ$ܓܛܓ [DevH],  — Hier à 00:04
-pk vous dit que je suis pauvre
-Jujublob [AS],  — Hier à 00:05
-en vrais, je pire c que c illisible
-RS.13$ܓ$ܓܛܓ [DevH],  — Hier à 00:05
-serieusement
-Spacetrale [REM],  — Hier à 00:05
-Même si dcp le
-}&#26174;&#31034;&#25991;&#26412;{
-
-Devrait êtres aussi à la fin pour faire <p></p>
- [DevH], 
-Spacetrale [REM],  — Hier à 00:05
-?
-On à jamais dit ça
- [REM], 
-Jujublob [AS],  — Hier à 00:06
-non, justement, si tu veux, en html  ce serait plutot <p>texte!µ!
-ont fais un truc pas du tout logique
-Spacetrale [REM],  — Hier à 00:06
-Hmmmmmmm intéressant
-Mais dcp à coder ça va être tout aussi chiant ;-;
-
-
-
-
-
-
-C'est le début du salon #général. 
-Spacetrale
- a rejoint le groupe. — 16/12/2026 23:57
-
-Fais coucou !
-Spacetrale [REM],  — 16/12/2026 23:57
-Yeaaaa
-Jujublob [AS],  — 16/12/2026 23:57
-helloow
-flemme de créé des salons adaptés
- [AS], 
-Spacetrale [REM],  — 16/12/2026 23:57
-Ouais pgrv
-C le language qui compte
-Jujublob [AS],  — 16/12/2026 23:58
-}&#26174;&#31034;&#25991;&#26412;{
-
-'(!>chorizo---!.:;tr***%%%%¨¨ s---!.:;bon---!.:;!<!)'
-
-!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335; &#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344; &#2325;&#2368; &#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;!!!
-c l'ébauche qu'on a
-je te l'explique
- [AS], 
-Spacetrale [REM],  — 16/12/2026 23:58
-Vsy
-Jujublob [AS],  — 16/12/2026 23:59
-}&#26174;&#31034;&#25991;&#26412;{
-
-c'est "début du texte" en chinois puis mis en vieux code html qui date d'avant utf8. quand les "é" était immondes.
-ca marque le début d'un texte
-Spacetrale [REM],  — 16/12/2026 23:59
-Genre un " ou un '?
-Jujublob [AS],  — 16/12/2026 23:59
-(et il est mis entre {} inversé
- [AS], 
-Spacetrale [REM],  — 16/12/2026 23:59
-Ohhhh
- [REM], 
-Jujublob [AS],  — 16/12/2026 23:59
-plutot un <p></p>
-Spacetrale [REM],  — 16/12/2026 23:59
-D'accord
-Spacetrale [REM],  — Hier à 00:00
-C vrai que à la fin c du html
-Ah c déjà minuit
-Jujublob [AS],  — Hier à 00:00
-!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335; &#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344; &#2325;&#2368; &#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;!!!
-
-alors, al c'est "fin du texte" mis en indou puis en vieux html d'avant UTF8
-entre !!! !!!
-Spacetrale [REM],  — Hier à 00:01
-Hmmm hmmmm
-Jujublob [AS],  — Hier à 00:01
-'(!>chorizo---!.:;tr***%%%%¨¨ s---!.:;bon---!.:;!<!)'
-
-la j'avoue j'ai un peux tapé au pif.
-
-en gros c "chorizo trés bon !" en language ambigué
-Spacetrale [REM],  — Hier à 00:01
-D'accord
-Donc une nouvelle langue aussi hmm hmmm
-RS.13$ܓ$ܓܛܓ
- vient de se glisser dans le serveur. — Hier à 00:02
-
-Fais coucou !
-Jujublob [AS],  — Hier à 00:02
-Spacetrale [REM],  — Hier à 00:02
-Jujublob [AS],  — Hier à 00:03
-j'ai t&pé au pif, mais ca vas permettre de faire bien galere a coder
- [AS], 
-Spacetrale [REM],  — Hier à 00:03
-Ui
-Jujublob [AS],  — Hier à 00:03
-aussi, nouvelle idée, ont est obligé de bloqué tout les espaces et mises a la ligne, sinon tout le code plante
-mwahahaha
-RS.13$ܓ$ܓܛܓ [DevH],  — Hier à 00:03
-avant just une question ?
-Spacetrale [REM],  — Hier à 00:04
-Donc avant de compiler / convertir faut enlever les espaces ect
-RS.13$ܓ$ܓܛܓ [DevH],  — Hier à 00:04
-laisser moi parle
-Spacetrale [REM],  — Hier à 00:04
-Bah jte laisse parler tkt
-Jujublob [AS],  — Hier à 00:04
-donc ca donne plutot;
-
-}&#26174;&#31034;&#25991;&#26412;{'(!>chorizo---!.:;tr***%%%%¨¨ s---!.:;bon---!.:;!<!)'!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;!!!
- [DevH], 
-Jujublob [AS],  — Hier à 00:04
-vsy
- [AS], 
-Spacetrale [REM],  — Hier à 00:04
-C'est très beau
-RS.13$ܓ$ܓܛܓ [DevH], 
-
-
-
-
-
-Spacetrale [REM],  — 16/12/2026 20:03
-Hâte de la sortie de albert👀
-Louis.exe — 16/12/2026 21:07
-1 prompt sur mon moteur de jeu et claude m'a meme sortie la video
-
-le jeu est jouable hein bien entendu
-et c'est pas un jeu internet, y'a l'installateur windows on peut aussi faire des jeux mobile
-Max~ [Java],  — 16/12/2026 22:08
-En terme de perf t’es comment ?
-Louis.exe — 16/12/2026 22:18
-60fps
-en 1980p
-et j'ai un pc de merde
-mais vraiment mdrrr
-en 4k je descend un peu ducoup
-Terranaus [PHST],  — 16/12/2026 22:20
-ohh propre
-Max~ [Java],  — 16/12/2026 22:42
-bon et dcp une version 1 c'est quand ?
-Zaphir [猫猫],  — 16/12/2026 22:44
-Attend la vidéo :dog_lmao:
-2ans qu’on attend nous
-Max~ [Java],  — 16/12/2026 22:44
-ehhh regarde le comment il donne envie de tester et tu dis d'attendre 😭
-:L_enerve:
-Zaphir [猫猫],  — 16/12/2026 22:44
-Je te jure ...
-C’est un commercial louis
-Max~ [Java],  — 16/12/2026 22:45
-vrm
-Zaphir [猫猫],  — 16/12/2026 22:45
-Enfin il fait monter la hype
-Mais elle va redescendre avant sa video lol
-#rip
-Max~ [Java],  — 16/12/2026 22:45
-xD
-a force d'attendre je vais dire a claude de créer albernette
-Jujublob [AS],  — 16/12/2026 23:37
-WAAAAH
- [Java], 
-Jujublob [AS],  — 16/12/2026 23:38
-lool
-et moi je vais lui demander de créé Alberta
-Spacetrale [REM],  — 16/12/2026 23:39
-;-;
-RS.13$ܓ$ܓܛܓ [DevH],  — 16/12/2026 23:47
-salut je suis nouveaux je me presente je suis un developeur ingegnieur robotique
-Spacetrale [REM],  — 16/12/2026 23:49
-D'accord
-Jujublob [AS],  — 16/12/2026 23:50
-et le but ce serras d'avoir le pire language de progra du monde ! genre incodable a la main, seule une ia peux le faire, et telleeeeement copliqué. genre en html il faut faire
-
-<p>chalut</p>
-
-pour afficher du texte, bah la il faudra : 
-
-}&#26174;&#31034;&#25991;&#26412;{
-
-'(!>chorizo---!.:;tr***%%%%¨¨ s---!.:;bon---!.:;!<!)'
-
-!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335; &#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344; &#2325;&#2368; &#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;!!!
-
-j'ai demandé a gemini de rendre mon lnguage encore plus dur il a mis:
-
-}&#26174;&#31034;&#25991;&#26412;§∅§{
-
-'(!>chorizo---!.:;tr***%%%%¨¨ s---!.:;bon---!.:;!<!)'  //~[INV:3|XOR:0x7A]~//
-
-!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335; &#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344; &#2325;&#2368; &#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???
-
-
-mais c parant car il a pas compris mon language, il a pas compris ce que je voulais afficher, lol 
-apres c une blague bien sur, je vais pas faire ca
- [AS], 
-Spacetrale [REM],  — 16/12/2026 23:51
-Ouuu shiii
-Intéressant comme langage
- [DevH], 
-Jujublob [AS],  — 16/12/2026 23:51
-oh, ok
- [REM], 
-Jujublob [AS],  — 16/12/2026 23:51
-lool
- [REM], 
-RS.13$ܓ$ܓܛܓ [DevH],  — 16/12/2026 23:51
-<p>je adopter<p> c comme du html
-Jujublob [AS],  — 16/12/2026 23:51
-c une immondice
- [DevH], 
-Jujublob [AS],  — 16/12/2026 23:51
-?
-Spacetrale [REM],  — 16/12/2026 23:52
-Du html pour coder
-Genre pour faire une requête en html faut utiliser un form mais après faut mettre une id pour avoir la valeur
-H[nombre] pour des niveaux de log
-Script pour les import
-RS.13$ܓ$ܓܛܓ [DevH],  — 16/12/2026 23:53
-je coder en php swift flutter sql et autrre
-Spacetrale [REM],  — 16/12/2026 23:53
-D'accord
- [AS], 
-Spacetrale [REM],  — 16/12/2026 23:53
-Mais naaaaannn
-C une perfection
-Jujublob [AS],  — 16/12/2026 23:53
-lool, bah vas y, comprend mon laguage puis code un site entier avec
-Spacetrale [REM],  — 16/12/2026 23:53
-L'art de faire l'inverse de ce que on devrait faire
- [AS], 
-RS.13$ܓ$ܓܛܓ [DevH],  — 16/12/2026 23:53
-ta raison
- [AS], 
-Spacetrale [REM],  — 16/12/2026 23:54
-Vsy
-Jujublob [AS],  — 16/12/2026 23:54
-attendez, je l'améliore...
-Spacetrale [REM],  — 16/12/2026 23:54
-Par contre faut réussir à compiler ton language avec ton langage
-Comme albert
-Jujublob [AS],  — 16/12/2026 23:55
-naaaah, je vais plutot faire un site qui traduit le Inalberta en html puis montre un exemple. j'ai déja fais ca pour un language avec un pote, jsute a modif le site
-RS.13$ܓ$ܓܛܓ [DevH],  — 16/12/2026 23:55
-sa vous dit on cree un language de de programmation
-Jujublob [AS],  — 16/12/2026 23:55
-for sure
- [AS], 
-Spacetrale [REM],  — 16/12/2026 23:55
-Lets gooo
-Jujublob [AS],  — 16/12/2026 23:55
-je créé un serv ?
- [DevH], 
-Spacetrale [REM],  — 16/12/2026 23:55
-Bien sur
- [AS], 
-Spacetrale [REM],  — 16/12/2026 23:56
-Vsy
-RS.13$ܓ$ܓܛܓ [DevH],  — 16/12/2026 23:56
-dot dou that pls
-Jujublob [AS],  — 16/12/2026 23:56
-le but ce serait de créé Inalberta
-jrive
- [AS], 
-Spacetrale [REM],  — 16/12/2026 23:56
-Yeaaaaa
-Cv c pas comme si j'avais déjà plus l'envie de coder mon bot dc
- [REM], 
-Max~ [Java],  — 16/12/2026 23:56
-wsh comment t'es pas cool ave le pauvre @RS.13$ܓ$ܓܛܓ
- [Java], 
-Spacetrale [REM],  — 16/12/2026 23:57
-Ouais mais tu veux que je lui réponde quoi ;-;
-Max~ [Java],  — 16/12/2026 23:57
-c'est vrai
- [Java], 
-Spacetrale [REM],  — 16/12/2026 23:57
-Jveux bien être gentil mais tu veux que je réponde quoi un mec qui donne juste son cv
-RS.13$ܓ$ܓܛܓ [DevH],  — Hier à 00:02
-bye je quitter le serveur je vous deraneg meme si mon pere est ministre
-Spacetrale [REM],  — Hier à 00:02
-Ah
-Spacetrale [REM],  — Hier à 00:12
-Bon bah y'a eu une erreur de compréhension de ta phrase @Max~ ;-;
-Il à cru que tu lui disait qu'il était pauvre ;-;
-Max~ [Java],  — Hier à 01:53
-;-;
- [Java], 
-Louis.exe — Hier à 11:36
-bientot je penses
-j'ai peut etre pas été clair mais l'objectif du discord cest aussi que si vous bossez sur des trucs cool bah de les partagez tant que vous essayez pas d'arnaquer les gens ou de hack ou autre
-Max~ [Java],  — Hier à 14:35
-on partage dans forum-concept ?
-Spacetrale [REM],  — Hier à 15:43
-oui
-jpense
-Louis.exe — Hier à 17:25
-jai fait un nouveau salon pour ça
-
-
-
-
-
-
-
-
-Inalberta
-Jujublob [AS], 
-OP
- — Hier à 00:49
-l'inverse d'Albert:
-
-c'est pas un language légé et facil a comprendre: il dot etre méga lourd, dificil a comprendre et super dur a coder
-Jujublob [AS], 
-OP
- — Hier à 00:50
-c plutot un projet hors du serveur, ont a déja commencer a le créé, pour l'instant ca donne:
-
-}&#26174;&#31034;&#25991;&#26412;{'(!>6032407202257136961930072415541402015045.:;!<!)'!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???}&#26174;&#31034;&#25991;&#26412;{'(!>6032407202257136961930072415541402015045.:;!<!)'!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???
-
-qui affiche "salut salut"
-le plus dure, je pense, c pas de l''écrire, c de le lire
-et le comprendre si ont ne connais pas l'inalberta, c impossible. juste IMPOSSIBLE
-Max~ [Java],  — Hier à 01:54
-https://www.emojicode.org/docs/guides/compile-and-run
-Louis.exe — Hier à 11:39
-tu peux le faire la mdr vous pouvez postez ce que vous faite aussi je m'en fou
-Spacetrale [REM],  — Hier à 12:15
-Yay
- [Java], 
-Jujublob [AS], 
-OP
- — Hier à 18:16
-oh, interessant
-Jujublob [AS], 
-OP
- — Hier à 18:17
-par contre j précise, ce serras complexe comme toi t'à fais lol
-Jujublob [AS], 
-OP
- — Hier à 18:26
-Mince, apres recherche sur internet, de sgens ont fait bien mieux...
-par exemple le brainfuck
-Max~ [Java],  — Hier à 18:39
-oui aussi
-Jujublob [AS], 
-OP
- — Hier à 18:42
-bon, faut avouer, que le brainfuck, il est quand meme moin impressionant que l'Inalberta
-Max~ [Java],  — Hier à 18:43
-juste ça
-++++++++[>++++++++<-]>+.
-permet d'afficher la lettre A
-Jujublob [AS], 
-OP
- — Hier à 18:43
-++++++++++[>+++++++++++>+++<<-]>+++++.------------------.+++++++++++.+++++++++.-.>++.<-.------------------.+++++++++++.+++++++++.-.
-et ca c'est salut salut
-pour écrire juste la lettre a avec l'inalberta, attendez, je vais coder ce petit bout...
-}&#26174;&#31034;&#25991;&#26412;{'(!>02257136.:;!<!)'!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???
-voila
-claude m'à fais un petit html pour afficher ce que faisd l'inalberta
-du premier coup, hé hé
-Image
-quand meme, entre
-
-++++++++[>++++++++<-]>+.
-
-et
-
-}&#26174;&#31034;&#25991;&#26412;{'(!>02257136.:;!<!)'!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???
-
-personelement, l'inalberta a l'air plus dur
-Spacetrale [REM],  — Hier à 18:59
-👀
-Jujublob [AS], 
-OP
- — Hier à 19:05
-je vous explique comment ca marche, étapes par étapes:
-
-}&#26174;&#31034;&#25991;&#26412;{
-la, c'est un peux comme la balise <p> en html.
-
-déja, c'est encadré par des {} inversé (}{), pour bien retourner le cerveau des dev abitués a des trucs logiques.
-
-ensuite, ont a un language HTML qui date d'avant L'UTF8 et qui donne 显示文本 une fosi décodé, quie st du chinois et qui s'ignifie "afficher le texte"
-
-'(!>02257136.:;!<!)'
-en gros, si ont traduit en html, ca veux dire... a ou a la limite >a</
-
-ca: # '(!> c'est pour ouvrir, et .:;!<!)' c'est pour fermer.
-
-mtn, ce qui rend le language IMPOSSIBLE a lire ou déchifrer pour quelqu'un qui ne le connais pas repose sur le 02257136 c'est la partie qui veux dire a en fait, le language est fait en sorte que chaque simbole, lettre etc, a son propre code a 8 chifre généré sur random.org. le code est statique, pas comme le malbolgue.
-
-!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???
-alors, la c'est pareil que la rpemiere balise, c du code d'avant UTF8.
-
-sauf que la, c'est de l'indou !
-
-ca se traduit par: टेक्स्ट प्रदर्शन की समाप्ति qui se retraduit par "fin de l’affichage du texte"
-
-
-petite logique deriere:
-1: déja, si il y a dans le code le moindre espace ou mise a la ligne, le code échoue. comme ca impossible de structurer le code. (sauf si tout est effacé apres, mais faut pas faire de faute)
-
-2: l'espace n'existe PAS. tout simplement, pour écrire a a il ne suffit pas de mettre 02257136 02257136 ou 022571360825013602257136 ou un truc du genre, non, il faut tout recoder. en gros, si ont traduit en html, ont est obligé pour écrire un phrase d'écrire:
-
-<p>salut,</p><p>je</p><p>suis</p><p>JUJUBLOB</p>
-
-voilaaa
-une horreure lol...
-
-
-
-
-
+  € 88440097   $ 69310574   £ 98557235
+
+
+────────────────────────────────────────────────────────────────
+ 4. CHIFFRES
+────────────────────────────────────────────────────────────────
+
+[MISE À JOUR — plus les messages d'actualité] Les chiffres ne
+suivent plus la table à 8 chiffres de random.org. Nouveau système :
+
+    4 = y5x ou x3y
+
+En gros : quand ça commence par y, ça prend le chiffre en dessous,
+et par x, celui du dessus. « comme ça le dev, il est bien embêté, il
+se trompe, il se retrouve avec un truc, et bref ».
+
+[OBSOLÈTE] Anciens codes des chiffres (8 chiffres, random.org) :
+
+  0 62804800   1 30603810   2 75008634   3 99780645
+  4 11662568   5 67338480   6 79988071   7 66919793
+  8 85674908   9 86637106
+
+(a = 02257136, R = 43316479, 4 = 11662568 : les trois codes donnés
+en ouverture de la discussion, avant le passage au système y/x.)
+
+
+────────────────────────────────────────────────────────────────
+ 5. CODAGE D'IMAGES — VERSION BÊTA, EN DÉVELOPPEMENT
+────────────────────────────────────────────────────────────────
+
+Idée (17/12/2026, 22:58) : « coder une image en Inalberta ». Ensuite
+il faudra donner ce skill à Inalberta. Faisabilité confirmée avec
+Claude Opus.
+
+Balises (pas d'espace dedans) :
+
+  Début de création d'image :
+      !i&#12392;&#12390;&#12418;&#32186;&#40599;&#12394;&#30011;&#20687;&#12398;&#34920;&#31034;tµ
+      → とても綺麗な画像の表示 = « Affichage de l'image très jolie »
+        (préfixée par !i, suffixée par tµ)
+
+  Fin de création d'image :
+      '"&#923;&#965;&#960;&#951;&#961;&#8056;&#957;&#964;&#941;&#955;&#959;&#962;&#964;&#8134;&#962;&#964;&#959;&#8166;&#954;&#945;&#955;&#959;&#8166;&#949;&#7984;&#948;&#974;&#955;&#959;&#965;&#7952;&#960;&#953;&#948;&#949;&#943;&#958;&#949;&#969;&#962;'°
+      → Λυπηρὸν τέλος τῆς τοῦ καλοῦ εἰδώλου ἐπιδείξεως (grec ancien)
+        = « Triste fin de l'affichage de la jolie image »
+        (préfixée par '", suffixée par °)
+
+Format du contenu (tel qu'implémenté dans index.html, en bêta) :
+  largeur×hauteur|ligne|ligne|…  (0 = blanc, 1 = noir), chaque
+  caractère encodé avec la table du point 3.
+
+⚠ ATTENTION : les images sont la partie BÊTA de l'Inalberta, encore
+en développement. Le site `index.html` de ce dépôt les affiche pour
+tester, mais ce n'est pas la version finale du langage.
+
+
+────────────────────────────────────────────────────────────────
+ 6. ANECDOTES DE LA CRÉATION (retranscription courte)
+────────────────────────────────────────────────────────────────
+
+- 16/12/2026 ~23:37 — « WAAAAH » de Jujublob devant la démo du
+  moteur de jeu de Louis.exe (hors sujet, mais c'est ce qui a lancé
+  la soirée).
+- 16/12/2026 23:56 — Jujublob : « le but ce serait de créé
+  Inalberta, je créé un serv ? » → création du serveur Discord.
+- 17/12/2026 ~00:19 — « wi let gooog » : génération des 140+ codes
+  sur random.org, collés en vrac dans le salon (liste brute conservée
+  dans l'historique du salon, recopiée dans la table du point 3).
+- 17/12/2026 ~00:49 (fil Inalberta) — « le plus dure, je pense, c pas
+  de l'écrire, c de le lire. et le comprendre si on ne connaît pas
+  l'inalberta, c impossible. juste IMPOSSIBLE ».
+- 17/12/2026 ~18:43 — premier HTML d'affichage fait par Claude « du
+  premier coup, hé hé » ; comparaison brainfuck vs Inalberta.
+- 17/12/2026 ~23:06 — idée du codage d'image, validée avec Claude
+  Opus.
+- Spacetrale : « L'art de faire l'inverse de ce que on devrait
+  faire. »
