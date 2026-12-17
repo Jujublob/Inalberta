@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afficheur de code</title>
+<style>
+:root{color-scheme:light dark;--fond:#e9edf2;--champ:#fff;--texte:#17212e;--trait:#8793a5;--cle:#2347c5;--err:#b3261e}
+@media(prefers-color-scheme:dark){:root{--fond:#111a27;--champ:#1a2638;--texte:#e6ecf5;--trait:#5d6c84;--cle:#8fa8ff;--err:#ff9b92}}
+body{margin:0 auto;max-width:760px;padding:24px 16px;background:var(--fond);color:var(--texte);font:16px/1.5 system-ui,sans-serif}
+h1{font:700 2rem/1.1 ui-monospace,monospace;color:var(--cle);margin:0 0 24px}
+label{display:block;font-weight:600;margin:20px 0 6px}
+textarea{box-sizing:border-box;width:100%;min-height:130px;padding:12px;border:2px solid var(--trait);border-radius:4px;background:var(--champ);color:inherit;font:15px/1.5 ui-monospace,monospace;word-break:break-all}
+button{margin-top:8px;padding:10px 18px;border:0;border-radius:4px;background:var(--cle);color:var(--fond);font:600 1rem system-ui;cursor:pointer}
+:focus-visible{outline:3px solid var(--cle);outline-offset:2px}
+iframe{box-sizing:border-box;width:100%;height:360px;border:2px solid var(--trait);border-radius:4px;background:#fff;color-scheme:light}
+#msg{min-height:1.5em;color:var(--err)}
+</style>
+</head>
+<body>
+<h1>}{ Afficheur de code !!!???</h1>
+
+<label for="texte">HTML (CSS et JS compris)</label>
+<textarea id="texte" placeholder="&lt;h1&gt;salut&lt;/h1&gt;" spellcheck="false"></textarea>
+<button id="enc">Écrire en code</button>
+<button id="img">Écrire une image (lignes de 0 et 1)</button>
+
+<label for="code">Code</label>
+<textarea id="code" placeholder="Colle le code ici"></textarea>
+<button id="dec">Traduire et afficher</button>
+<button id="copie">Copier le code</button>
+<p id="msg" role="status"></p>
+
+<label for="apercu">Aperçu</label>
+<iframe id="apercu" title="Aperçu" sandbox="allow-scripts allow-modals"></iframe>
+
+<script>
+// Balises gardées telles quelles : rien n'est traduit ni converti
+const DEBUT = String.raw`}&#26174;&#31034;&#25991;&#26412;{`;
+const AVANT = "'(!>";
+const APRES = ".:;!<!)'";
+const FIN = String.raw`!!!&#2335;&#2375;&#2325;&#2381;&#2360;&#2381;&#2335;&#2346;&#2381;&#2352;&#2342;&#2352;&#2381;&#2358;&#2344;&#2325;&#2368;&#2360;&#2350;&#2366;&#2346;&#2381;&#2340;&#2367;???`;
+
+// Balises d'image (sans aucun espace)
+const IMG_DEBUT = String.raw`!i&#12392;&#12390;&#12418;&#32186;&#40599;&#12394;&#30011;&#20687;&#12398;&#34920;&#31034;tµ`;
+const IMG_FIN = String.raw`'"&#923;&#965;&#960;&#951;&#961;&#8056;&#957;&#964;&#941;&#955;&#959;&#962;&#964;&#8134;&#962;&#964;&#959;&#8166;&#954;&#945;&#955;&#959;&#8166;&#949;&#7984;&#948;&#974;&#955;&#959;&#965;&#7952;&#960;&#953;&#948;&#949;&#943;&#958;&#949;&#969;&#962;'°`;
+
+const TABLE = String.raw`
+a02257136 b65878203 c44626463 d20540537 e92939944 f39196659 g38268949 h99837122 i02806076 j64300276 k88509070 l96193007 m46469844 n27707301 o18348360 p28589899 q46106472 r61302560 s60324072 t02015045 u24155414 v34644197 w93070237 x95406021 y27216670 z74397366
+A29528864 B85818158 C55509381 D91650845 E10828674 F70534347 G29582208 H29515349 I85988077 J52022480 K45135694 L45478285 M68790274 N78124948 O33183935 P68561032 Q16615457 R43316479 S88970166 T61341815 U38437167 V98629994 W99177101 X74604983 Y05469939 Z74493068
+à59264789 â65574001 æ71752853 ç30213734 é89764859 è38221120 ê23131054 ë97993648 î36892884 ï33817758 ô46494678 œ97869573 ù10498933 û96252426 ü18658177 ÿ29799536
+À73277555 Â38633395 Æ01600142 Ç30209500 É14391036 È28952328 Ê05897566 Ë87510041 Î83012522 Ï96267072 Ô84625604 Œ55516147 Ù93961271 Û26117543 Ü47722498 Ÿ39031198
+062804800 130603810 275008634 399780645 411662568 567338480 679988071 766919793 885674908 986637106
+.01449835 ,13683408 ;86475758 :98479299 !84161290 ?34184282 …22242929
+'79116960 ’30085614 "39359425 «67901294 »99137486 “48369754 ”60765759
+-62747938 –59975580 —86515631 _61300960
+(38927545 )98927089 [43118945 ]75094346 {49796083 }37960777
+/59112684 \02231276 |01998578
+@14707636 #68933843 &68540660 §71572686 *02860516
++14946585 =31677092 ×16301868 ÷42745018 <26518181 >09639787 %81073320 °09294622
+€88440097 $69310574 £98557235`;
+
+const versCode = new Map(), versTexte = new Map();
+for (const t of TABLE.trim().split(/\s+/)) {
+  versCode.set(t[0], t.slice(1));
+  versTexte.set(t.slice(1), t[0]);
+}
+
+const $ = id => document.getElementById(id);
+
+$("enc").onclick = () => {
+  const texte = $("texte").value.normalize("NFC").replace(/\t/g, " ");
+  $("code").value = "";
+  if (texte.includes("\n")) return $("msg").textContent = "Le retour à la ligne n'est pas encore possible.";
+  const inconnus = [...texte].filter(c => c !== " " && !versCode.has(c));
+  if (inconnus.length) return $("msg").textContent = "Caractères absents de la table : " + [...new Set(inconnus)].join(" ");
+  // Un bloc complet par mot : deux blocs collés = un espace
+  $("code").value = texte.split(" ").map(mot =>
+    DEBUT + AVANT + [...mot].map(c => versCode.get(c)).join("") + APRES + FIN).join("");
+  $("msg").textContent = "";
+};
+
+// Format : largeur×hauteur|ligne|ligne...  (0 = blanc, 1 = noir)
+$("img").onclick = () => {
+  const lignes = $("texte").value.trim().split("\n");
+  $("code").value = "";
+  if (!lignes.every(l => /^[01]+$/.test(l) && l.length === lignes[0].length))
+    return $("msg").textContent = "Image : des lignes de même longueur, avec seulement des 0 et des 1.";
+  const plan = `${lignes[0].length}×${lignes.length}|${lignes.join("|")}`;
+  $("code").value = IMG_DEBUT + [...plan].map(c => versCode.get(c)).join("") + IMG_FIN;
+  $("msg").textContent = "";
+};
+
+function afficherImage(code) {
+  const erreur = m => $("msg").textContent = m;
+  if (!code.endsWith(IMG_FIN)) return erreur("La balise de fin d'image est absente ou modifiée.");
+  const corps = code.slice(IMG_DEBUT.length, -IMG_FIN.length);
+  if (!/^(\d{8})+$/.test(corps)) return erreur("Code invalide : il faut des chiffres par groupes de 8.");
+  const plan = corps.match(/\d{8}/g).map(n => versTexte.get(n) ?? "?").join("");
+  const [taille, ...lignes] = plan.split("|");
+  const m = taille.match(/^(\d+)×(\d+)$/);
+  if (!m || lignes.length !== +m[2] || !lignes.every(l => l.length === +m[1] && /^[01]+$/.test(l)))
+    return erreur("Image invalide : " + plan);
+  const cases = lignes.flatMap((l, y) => [...l].map((v, x) =>
+    v === "1" ? `<rect x="${x}" y="${y}" width="1" height="1"/>` : "")).join("");
+  $("texte").value = lignes.join("\n");
+  $("apercu").srcdoc = `<svg viewBox="0 0 ${+m[1]} ${+m[2]}" shape-rendering="crispEdges" style="width:100%;height:90vh">${cases}</svg>`;
+  erreur("");
+}
+
+$("dec").onclick = () => {
+  const code = $("code").value;
+  const ouvre = DEBUT + AVANT, ferme = APRES + FIN;
+  $("texte").value = "";
+  $("apercu").srcdoc = "";
+  if (/\s/.test(code)) return $("msg").textContent = "Code invalide : il contient un espace ou un retour à la ligne.";
+  if (code.startsWith(IMG_DEBUT)) return afficherImage(code);
+  if (!code.startsWith(ouvre)) return $("msg").textContent = "La balise de début est absente ou modifiée.";
+  if (!code.endsWith(ferme)) return $("msg").textContent = "La balise de fin est absente ou modifiée.";
+  const blocs = code.slice(ouvre.length, -ferme.length).split(ferme + ouvre);
+  const mots = [];
+  for (const bloc of blocs) {
+    if (!/^(\d{8})*$/.test(bloc)) return $("msg").textContent = "Code invalide : balise abîmée ou chiffres incomplets.";
+    let mot = "";
+    for (const n of bloc.match(/\d{8}/g) || []) {
+      if (!versTexte.has(n)) return $("msg").textContent = "Numéro inconnu : " + n;
+      mot += versTexte.get(n);
+    }
+    mots.push(mot);
+  }
+  const resultat = mots.join(" ");
+  $("texte").value = resultat;
+  $("apercu").srcdoc = resultat;
+  $("msg").textContent = "";
+};
+
+$("copie").onclick = async () => {
+  try {
+    await navigator.clipboard.writeText($("code").value);
+    $("msg").textContent = "Code copié.";
+  } catch {
+    $("code").select();
+    $("msg").textContent = "Copie bloquée : utilise Ctrl+C.";
+  }
+};
+</script>
+</body>
+</html>
