@@ -194,6 +194,11 @@ En gros : quand ça commence par y, ça prend le chiffre en dessous,
 et par x, celui du dessus. « comme ça le dev, il est bien embêté, il
 se trompe, il se retrouve avec un truc, et bref ».
 
+Précision (précisée par Jujublob après coup) : ce système ne
+concerne QUE les chiffres. Les lettres et les autres caractères
+gardent leur code à 8 chiffres de la table du point 3 ; pas de x ni
+de y (au sens de ce système) pour eux.
+
 [OBSOLÈTE] Anciens codes des chiffres (8 chiffres, random.org) :
 
   0 62804800   1 30603810   2 75008634   3 99780645
